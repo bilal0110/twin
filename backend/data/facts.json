@@ -1,0 +1,23 @@
+{
+    "full_name": "Mohammad Bilal",
+    "name": "Bilal",
+    "current_role": "AIML Engineer",
+    "location": "New Delhi",
+    "email": "bilalmohd175@gmail.com",
+    "linkedin": "linkedin.com/in/mohammad-bilal-0b41758a",
+    "github" : "https://github.com/bilal0110",
+    "specialties": [
+      "Data Analytics",
+      "Statistics",
+      "ML",
+      "DL"
+    ],
+    "years_experience": 3,
+    "education": [
+      {
+        "degree": "BBA",
+        "institution": "JMI",
+        "year": "2021"
+      }
+    ]
+  }
